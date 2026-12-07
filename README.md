@@ -46,7 +46,7 @@ The [11-table schema](sql/schema.sql) keeps properties, listings, addresses, and
    ```
 
 4. Run the cells in order using that environment. Enter your PostgreSQL username and password when prompted. The defaults are `localhost`, port `5432`, and database `dream_homes`; optional environment settings are `PGHOST`, `PGPORT`, `PGDATABASE`, `PGUSER`, and `PGPASSWORD`.
-5. After the load, open [sql/top-brokerages.sql](sql/top-brokerages.sql) in pgAdmin’s Query Tool against the same database. Its top result in the original snapshot was Compass. Additional queries and interpretations are in the [report](docs/project-report.pdf).
+5. After the load, open [sql/top-brokerages.sql](sql/top-brokerages.sql) in pgAdmin’s Query Tool against the same database. Its top result in the original snapshot was Compass.
 
 **Reproducing the analysis:** The notebook reflects the team’s original source snapshots and row order. Before loading a newer extract, review the manual address matches and the license-type mapping. The final borough correction needs internet access; the CSV table export occurs **before** that correction, so query PostgreSQL for the corrected results or rerun the export cell afterward. Notebook outputs are cleared in this public copy; the report preserves the recorded results and dashboard views.
 
