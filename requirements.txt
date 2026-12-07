@@ -1,0 +1,6 @@
+jupyterlab>=4,<5
+ipykernel>=6,<8
+pandas>=2.2,<3
+numpy>=1.26,<3
+SQLAlchemy>=2.0,<2.1
+psycopg2-binary>=2.9,<3
